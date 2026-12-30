@@ -4,6 +4,10 @@ Inspect native [Candle](https://github.com/Spiritst/Candle) programs on Windows.
 
 ## Install
 
+If you have the matching binary extension ZIP, extract it into the SDK root. The viewer and profiling libraries should appear in `extensions/devtools/bin`. A binary installation can run directly without installing Rust or Grandeur.
+
+## Build from source
+
 Use a Candle SDK with extension support. From the SDK root, clone the repository into `extensions/devtools`. Install [Grandeur](https://github.com/Spiritst/grandeur) under `pkgs/grandeur` and build its CPU renderer first.
 
 ```powershell
@@ -21,6 +25,8 @@ candlec devtools build/app.ctrace
 candlec devtools build/app.exe
 python extensions/devtools/tests/test-devtools.py --gui
 ```
+
+After a full build, `python extensions/devtools/package.py` creates a standalone ZIP under `extensions/devtools/build`.
 
 Recordings and the viewer stay on your machine. Ordinary programs do not require the extension.
 

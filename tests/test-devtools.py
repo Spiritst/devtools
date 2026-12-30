@@ -148,7 +148,7 @@ def suite(cc, work, gui, bench):
     assert "double-reductions-ok" in p.stdout and reductions.events("Range")
     p, interleaved = profile(EXAMPLES / "async_interleaving.candle", "async")
     assert p.stdout.strip() == "RAB!ABAB" and interleaved.events("Fail")
-    p, wasm = profile(ROOT / "lib/wasm/examples/add.candle", "wasm")
+    p, wasm = profile(EXAMPLES / "wasm_add.candle", "wasm")
     assert p.stdout.split() == ["30", "42"]
     print("PASS  nested signals, capped trace, parallel GC, reductions, failed Future, Wasm", flush=True)
 
