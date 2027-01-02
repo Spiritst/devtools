@@ -8,7 +8,7 @@ If you have the matching binary extension ZIP, extract it into the SDK root. The
 
 ## Build from source
 
-Use a Candle SDK with extension support. From the SDK root, clone the repository into `extensions/devtools`. Install [Grandeur](https://github.com/Spiritst/grandeur) under `pkgs/grandeur` and build its CPU renderer first.
+Use a Candle SDK with extension support. From the SDK root, clone the repository into `extensions/devtools`. Install [Grandeur](https://github.com/Spiritst/grandeur) and [Markdown](https://github.com/Spiritst/pkgs/tree/main/markdown) side by side in `pkgs`. Use the matching CPU renderer from the Grandeur release or build it locally.
 
 ```powershell
 git clone https://github.com/Spiritst/devtools.git extensions/devtools

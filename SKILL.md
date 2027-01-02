@@ -4,10 +4,12 @@ description: "Record Candle native programs and inspect trace timelines, paralle
 metadata:
   format: "1"
   package: "devtools"
-  sdk: ">=0.1.2"
+  version: "0.1.1"
+  sdk: ">=0.1.3"
   target: [windows]
   dependencies:
-    grandeur: "^0.1.0"
+    grandeur: "^0.1.1"
+    markdown: "^0.1.1"
 ---
 
 # Candle DevTools
